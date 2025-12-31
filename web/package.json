@@ -28,9 +28,9 @@
     "lodash": "^4.17.21",
     "node-emoji": "^1.11.0",
     "pinia": "^2.1.4",
-    "prismjs": "^1.29.0",
+    "prismjs": "^1.30.0",
     "vue": "^3.3.4",
-    "vue-i18n": "^9.2.2",
+    "vue-i18n": "^9.14.5",
     "vue-router": "^4.2.2"
   },
   "devDependencies": {
@@ -60,7 +60,7 @@
     "typescript": "5.0.3",
     "unplugin-icons": "^0.16.3",
     "unplugin-vue-components": "^0.24.1",
-    "vite": "^4.3.9",
+    "vite": "^5.4.21",
     "vite-plugin-prismjs": "^0.0.8",
     "vite-plugin-windicss": "^1.9.0",
     "vite-svg-loader": "^4.0.0",
